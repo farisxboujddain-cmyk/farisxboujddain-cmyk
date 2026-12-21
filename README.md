@@ -35,16 +35,18 @@ and software experiences focused on useful ideas.
 
 <div align="center"><img src="./assets/streak.svg" alt="Contribution activity" width="100%" /></div>
 
-## 🟥 projects
+## 🟥 selected repositories
 
-| Project | Focus |
+| Repository | Status |
 |---|---|
-| [AXIOM](https://github.com/farisxboujddain-cmyk/axiom) | Developer identity |
-| [AXIOMTECHWEBSAIT](https://github.com/farisxboujddain-cmyk/AXIOMTECHWEBSAIT) | Company website |
-| [axiom-nova](https://github.com/farisxboujddain-cmyk/axiom-nova) | AI application |
-| [orgaai-app](https://github.com/farisxboujddain-cmyk/orgaai-app) | Android AI application |
-| [android-ai](https://github.com/farisxboujddain-cmyk/android-ai) | Android AI development |
-| [prompts.chat](https://github.com/farisxboujddain-cmyk/prompts.chat) | Prompt library |
+| [Kraken](https://github.com/AxiomTechHQ/kraken) | Existing AXIOMTECH project |
+| [AXIOMTECHWEBSAIT](https://github.com/farisxboujddain-cmyk/AXIOMTECHWEBSAIT) | Website repository |
+| [orgaai-app](https://github.com/farisxboujddain-cmyk/orgaai-app) | Android AI app repository |
+| [android-ai](https://github.com/farisxboujddain-cmyk/android-ai) | Android development repository |
+| [odysseus](https://github.com/farisxboujddain-cmyk/odysseus) | AI / software repository |
+| [axiomtech-hub](https://github.com/farisxboujddain-cmyk/axiomtech-hub) | AXIOMTECH hub repository |
+
+<sub>Repository links are provided as project workspaces; activity and completeness vary by project.</sub>
 
 ---
 
