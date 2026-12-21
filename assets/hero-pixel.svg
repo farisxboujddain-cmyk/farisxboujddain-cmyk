@@ -1,34 +1,78 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="420" viewBox="0 0 1200 420" shape-rendering="crispEdges">
-<rect width="1200" height="420" fill="#070708"/>
-<path d="M0 350H1200M0 70H1200" stroke="#421218" stroke-width="3"/>
-<g fill="#260b10" opacity=".8"><rect x="28" y="28" width="8" height="8"/><rect x="52" y="28" width="8" height="8"/><rect x="76" y="28" width="8" height="8"/><rect x="1100" y="370" width="8" height="8"/><rect x="1124" y="370" width="8" height="8"/><rect x="1148" y="370" width="8" height="8"/></g>
-<g transform="translate(64 95)">
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="460" viewBox="0 0 1200 460" shape-rendering="crispEdges">
+<rect width="1200" height="460" fill="#070708"/>
+<defs><pattern id="grid" width="24" height="24" patternUnits="userSpaceOnUse"><path d="M24 0H0V24" fill="none" stroke="#160d10" stroke-width="1"/></pattern></defs>
+<rect width="1200" height="460" fill="url(#grid)"/>
+<path d="M0 28H1200M0 430H1200" stroke="#64151d" stroke-width="3"/>
+<g transform="translate(58 82)">
  <g fill="#e53935"><rect x="0" y="0" width="14" height="14"/><rect x="22" y="0" width="14" height="14"/><rect x="44" y="0" width="14" height="14"/></g>
- <text x="0" y="82" fill="#bfc0c4" font-family="monospace" font-size="22" letter-spacing="5">AXIOMTECH</text>
- <text x="0" y="174" fill="#f1f1f1" font-family="monospace" font-size="68" font-weight="bold">FARIS</text>
- <text x="2" y="220" fill="#e53935" font-family="monospace" font-size="22" letter-spacing="3">THE BUILDER</text>
- <text x="2" y="276" fill="#b9b9bd" font-family="monospace" font-size="18">&gt; BUILD • INNOVATE • LEAD</text>
- <text x="2" y="312" fill="#77777d" font-family="monospace" font-size="15">DEVELOPER / AXIOMTECH</text>
+ <text x="0" y="72" fill="#bfc0c4" font-family="monospace" font-size="20" letter-spacing="5">AXIOMTECH // PROFILE</text>
+ <text x="0" y="162" fill="#f0f0f2" font-family="monospace" font-size="72" font-weight="bold">FARIS</text>
+ <text x="0" y="207" fill="#e53935" font-family="monospace" font-size="21" letter-spacing="3">THE KNIGHT</text>
+ <path d="M0 232H430" stroke="#76202a" stroke-width="2"/>
+ <text x="0" y="275" fill="#dedee1" font-family="monospace" font-size="19">&gt; BUILD WITH PURPOSE</text>
+ <text x="0" y="310" fill="#dedee1" font-family="monospace" font-size="19">&gt; CREATE THE FUTURE</text>
+ <text x="0" y="355" fill="#77777d" font-family="monospace" font-size="15">DEVELOPER / AXIOMTECH</text>
 </g>
-<!-- Pixel knight: cape -->
-<g transform="translate(730 42)">
- <g fill="#31090e"><rect x="150" y="120" width="190" height="34"/><rect x="130" y="154" width="230" height="34"/><rect x="110" y="188" width="260" height="34"/><rect x="90" y="222" width="290" height="34"/><rect x="70" y="256" width="300" height="34"/><rect x="54" y="290" width="290" height="34"/></g>
- <g fill="#a51e29"><rect x="280" y="154" width="28" height="34"/><rect x="250" y="188" width="28" height="34"/><rect x="310" y="222" width="28" height="34"/><rect x="270" y="256" width="28" height="34"/><rect x="220" y="290" width="28" height="34"/></g>
- <!-- helmet silhouette -->
- <g fill="#73767d"><rect x="150" y="28" width="120" height="28"/><rect x="122" y="56" width="176" height="28"/><rect x="108" y="84" width="190" height="56"/><rect x="122" y="140" width="162" height="28"/><rect x="150" y="168" width="120" height="28"/></g>
- <g fill="#34373e"><rect x="164" y="42" width="92" height="14"/><rect x="136" y="70" width="148" height="14"/><rect x="122" y="98" width="162" height="28"/><rect x="136" y="140" width="134" height="14"/><rect x="164" y="168" width="92" height="14"/></g>
- <g fill="#aeb2b8"><rect x="150" y="84" width="14" height="14"/><rect x="248" y="84" width="14" height="14"/><rect x="136" y="126" width="14" height="14"/><rect x="262" y="126" width="14" height="14"/></g>
- <rect x="164" y="112" width="92" height="14" fill="#08090b"/>
- <rect x="178" y="112" width="14" height="14" fill="#e53935"/>
- <!-- shoulders and armor -->
- <g fill="#858991"><rect x="80" y="182" width="70" height="42"/><rect x="260" y="182" width="70" height="42"/><rect x="108" y="210" width="210" height="70"/><rect x="136" y="280" width="154" height="42"/></g>
- <g fill="#42464e"><rect x="94" y="196" width="42" height="14"/><rect x="274" y="196" width="42" height="14"/><rect x="122" y="224" width="182" height="42"/><rect x="150" y="294" width="126" height="14"/></g>
- <g fill="#c1c4c9"><rect x="108" y="182" width="28" height="14"/><rect x="274" y="182" width="28" height="14"/><rect x="178" y="238" width="70" height="14"/></g>
- <!-- red chest crest -->
- <g fill="#e53935"><rect x="192" y="210" width="28" height="14"/><rect x="178" y="224" width="14" height="14"/><rect x="220" y="224" width="14" height="14"/><rect x="192" y="238" width="28" height="14"/></g>
- <!-- sword -->
- <g><rect x="28" y="208" width="14" height="126" fill="#c6c9ce"/><rect x="14" y="334" width="42" height="14" fill="#d9dce0"/><rect x="28" y="348" width="14" height="42" fill="#8d929a"/><rect x="14" y="390" width="42" height="14" fill="#e53935"/></g>
+<!-- Gothic throne silhouette -->
+<g fill="#21171a"><path d="M690 370V180H730V105H770V65H810V105H850V180H890V370Z"/><path d="M700 200H880V220H700Z"/><path d="M670 370H920V395H670Z"/></g>
+<g fill="#4a3335"><path d="M750 180V112H780V82H800V112H830V180Z"/><path d="M710 220H870V238H710Z"/></g>
+<!-- Long dark hair flowing behind helmet -->
+<g fill="#08090c"><rect x="850" y="90" width="42" height="160"/><rect x="880" y="115" width="28" height="155"/><rect x="820" y="105" width="30" height="145"/><rect x="790" y="135" width="32" height="100"/><rect x="900" y="170" width="20" height="130"/></g>
+<g fill="#24252b"><rect x="866" y="100" width="14" height="112"/><rect x="834" y="122" width="14" height="98"/><rect x="894" y="145" width="12" height="95"/></g>
+<!-- knight's seated armored body -->
+<g>
+ <!-- shoulders -->
+ <path d="M730 220H790V200H850V220H900V250H920V300H890V330H740V300H710V250H730Z" fill="#777b83"/>
+ <path d="M744 226H790V214H850V226H884V252H900V288H870V310H760V288H730V252H744Z" fill="#343840"/>
+ <path d="M720 238H750V270H730V292H710V262Z" fill="#aeb2b8"/>
+ <path d="M870 238H900V262H920V292H900V270H880Z" fill="#aeb2b8"/>
+ <!-- chest plates -->
+ <rect x="760" y="248" width="120" height="76" fill="#858991"/>
+ <rect x="774" y="260" width="92" height="52" fill="#3d424a"/>
+ <path d="M790 260H850V274H862V288H850V302H790V288H778V274H790Z" fill="#9ca1a9"/>
+ <path d="M804 274H838V288H804Z" fill="#1b1c20"/>
+ <path d="M818 274H832V288H818Z" fill="#b92732"/>
+ <!-- left arm crossing inward -->
+ <path d="M710 252H744V274H770V292H798V312H778V330H748V310H722V292H700V270Z" fill="#777b83"/>
+ <path d="M718 264H742V282H768V300H790V312H770V320H748V302H724V286H710V274Z" fill="#c0c3c8"/>
+ <path d="M730 270H744V284H758V298H744V292H730Z" fill="#454951"/>
+ <!-- right arm crossing inward -->
+ <path d="M878 250H906V272H922V296H902V316H878V332H850V312H870V294H886V276H870Z" fill="#777b83"/>
+ <path d="M884 262H900V278H912V294H894V310H874V320H858V306H878V288H892Z" fill="#c0c3c8"/>
+ <path d="M882 268H896V282H884V296H870V284Z" fill="#454951"/>
+ <!-- gauntleted hands clasping sword pommel -->
+ <rect x="790" y="304" width="42" height="20" fill="#b8bbc1"/>
+ <rect x="820" y="292" width="42" height="20" fill="#d0d2d6"/>
+ <rect x="804" y="316" width="42" height="14" fill="#555a63"/>
+ <!-- lap / armored legs -->
+ <path d="M748 326H888V350H910V392H840V372H790V392H710V360H730V340H748Z" fill="#626770"/>
+ <path d="M760 340H820V360H780V378H730V360H748V350H760Z" fill="#aeb2b8"/>
+ <path d="M834 340H880V356H894V378H850V364H820V350H834Z" fill="#aeb2b8"/>
+ <path d="M760 350H790V364H760Z M850 350H880V364H850Z" fill="#343840"/>
 </g>
-<text x="64" y="392" fill="#5f5f65" font-family="monospace" font-size="13">[ SYSTEM ONLINE ]</text>
-<text x="950" y="392" fill="#e53935" font-family="monospace" font-size="13">PIXEL KNIGHT // 01</text>
+<!-- closed medieval great helm -->
+<g>
+ <path d="M778 82H790V60H814V48H858V60H882V82H894V150H880V174H850V190H810V174H782V150H766V106H778Z" fill="#aeb2b8"/>
+ <path d="M792 72H814V60H858V72H878V94H886V144H868V160H842V174H814V160H790V144H778V104H792Z" fill="#555a63"/>
+ <path d="M804 82H826V70H850V82H868V104H876V140H860V152H840V164H818V152H798V140H790V104H804Z" fill="#252930"/>
+ <!-- helmet brow and faceplate -->
+ <path d="M790 104H878V120H790Z" fill="#c5c8ce"/>
+ <path d="M798 120H870V138H854V152H814V138H798Z" fill="#777d86"/>
+ <path d="M804 124H864V134H804Z" fill="#101216"/>
+ <!-- narrow visor slit -->
+ <rect x="812" y="126" width="42" height="6" fill="#050608"/>
+ <!-- breathing perforations -->
+ <g fill="#15171b"><rect x="810" y="144" width="6" height="6"/><rect x="824" y="144" width="6" height="6"/><rect x="838" y="144" width="6" height="6"/><rect x="852" y="144" width="6" height="6"/><rect x="818" y="158" width="6" height="6"/><rect x="832" y="158" width="6" height="6"/><rect x="846" y="158" width="6" height="6"/></g>
+ <path d="M778 104H790V144H778Z M878 104H890V144H878Z" fill="#d0d3d8"/>
+</g>
+<!-- sword held upright in front, hands around crossguard -->
+<g>
+ <rect x="826" y="308" width="14" height="122" fill="#d9dce1"/>
+ <rect x="812" y="308" width="42" height="12" fill="#f0f1f2"/>
+ <rect x="798" y="320" width="70" height="12" fill="#858b94"/>
+ <rect x="830" y="332" width="8" height="74" fill="#8f949d"/>
+ <rect x="816" y="406" width="36" height="12" fill="#b7bbc2"/>
+</g>
+<text x="58" y="438" fill="#68686f" font-family="monospace" font-size="13">[ PROFILE SYSTEM ONLINE ]</text>
+<text x="960" y="438" fill="#e53935" font-family="monospace" font-size="13">PIXEL KNIGHT // AXIOM</text>
 </svg>
