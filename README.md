@@ -1,8 +1,6 @@
 <!-- AXIOM PROFILE | terminal-inspired profile README -->
 <div align="center">
 
-<img src="./assets/hero-pixel.svg" alt="AXIOMTECH terminal banner" width="100%" />
-
 [![GitHub](https://img.shields.io/badge/GitHub-farisxboujddain--cmyk-111111?style=flat-square&logo=github)](https://github.com/farisxboujddain-cmyk)
 [![Profile](https://img.shields.io/badge/PROFILE-ONLINE-e53935?style=flat-square)](https://github.com/farisxboujddain-cmyk)
 
